@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>taste-skill — antes / depois</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: system-ui, sans-serif; }
+  .toggle { position: sticky; top: 0; display: flex; gap: 8px; padding: 12px 16px;
+            background: #111; }
+  .toggle button { padding: 10px 18px; border: 1px solid #444; border-radius: 8px;
+                   background: transparent; color: #eee; cursor: pointer; font-size: 15px; }
+  .toggle button[aria-pressed="true"] { background: #eee; color: #111; }
+  .toggle button:focus-visible { outline: 2px solid #fb923c; outline-offset: 2px; }
+  section { display: none; }
+  section.on { display: block; }
+
+  /* ===== ANTES: o template que todo agente entrega ===== */
+  .antes { padding: 48px 24px; background: #f9fafb; color: #111827; text-align: center; }
+  .antes h1 { font-size: 28px; font-weight: 700; margin-bottom: 16px; }
+  .antes .sub { color: #6b7280; margin-bottom: 24px; }
+  .antes .btn { display: inline-block; padding: 12px 24px; border-radius: 8px; color: #fff;
+                text-decoration: none; font-weight: 600;
+                background: linear-gradient(90deg, #7c3aed, #2563eb);
+                box-shadow: 0 4px 14px rgba(124,58,237,.4); }
+  .antes .cards { display: grid; gap: 16px; margin-top: 48px;
+                  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  .antes .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px;
+                 padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+  .antes .card h3 { font-size: 17px; margin: 12px 0 8px; }
+  .antes .card p { font-size: 14px; color: #6b7280; }
+
+  /* ===== DEPOIS: decisão registrada ===== */
+  .depois { --bg:#faf8f5; --surface:#fff; --ink:#1c1917; --ink-2:#57534e;
+            --line:#e7e2da; --action:#c2410c;
+            padding: 96px 24px 64px; background: var(--bg); color: var(--ink); }
+  .depois .wrap { max-width: 1080px; margin: 0 auto; }
+  .depois .kicker { font-size: 13px; font-weight: 650; letter-spacing: .12em;
+                    text-transform: uppercase; color: var(--action); margin-bottom: 24px; }
+  .depois h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05;
+               letter-spacing: -0.02em; max-width: 14ch; margin-bottom: 24px; }
+  .depois .sub { font-size: 18px; line-height: 1.55; color: var(--ink-2);
+                 max-width: 52ch; margin-bottom: 40px; }
+  .depois .btn { display: inline-block; padding: 16px 32px; border-radius: 8px;
+                 background: var(--action); color: #fff; text-decoration: none;
+                 font-weight: 650; font-size: 16px; }
+  .depois .btn:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; }
+  .depois .rows { margin-top: 96px; border-top: 1px solid var(--line); }
+  .depois .row { display: grid; grid-template-columns: 1fr 2fr; gap: 24px;
+                 padding: 32px 0; border-bottom: 1px solid var(--line); }
+  .depois .row h3 { font-size: 20px; letter-spacing: -0.01em; }
+  .depois .row p { font-size: 16px; line-height: 1.6; color: var(--ink-2); max-width: 60ch; }
+  @media (max-width: 640px) { .depois .row { grid-template-columns: 1fr; gap: 8px; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<nav class="toggle" aria-label="Alternar versão">
+  <button id="b-antes" aria-pressed="true">Antes</button>
+  <button id="b-depois" aria-pressed="false">Depois</button>
+</nav>
+
+<section id="antes" class="antes on">
+  <h1>Bem-vindo à nossa plataforma inovadora</h1>
+  <p class="sub">A solução completa para transformar o seu negócio com tecnologia de ponta.</p>
+  <a class="btn" href="#">Começar agora</a>
+  <div class="cards">
+    <div class="card"><div>🚀</div><h3>Rápido</h3><p>Performance incrível para o seu dia a dia.</p></div>
+    <div class="card"><div>🔒</div><h3>Seguro</h3><p>Segurança de nível empresarial para seus dados.</p></div>
+    <div class="card"><div>📈</div><h3>Escalável</h3><p>Cresça sem limites com nossa infraestrutura.</p></div>
+  </div>
+</section>
+
+<section id="depois" class="depois">
+  <div class="wrap">
+    <p class="kicker">Exemplo</p>
+    <h1>Uma frase que diz o que o produto faz.</h1>
+    <p class="sub">Uma linha que diz para quem é e o que a pessoa ganha.
+       Sem adjetivo que não dá para provar.</p>
+    <a class="btn" href="#">A ação que conta</a>
+    <div class="rows">
+      <div class="row"><h3>Hierarquia</h3>
+        <p>Um título manda, um botão pede o clique, o resto recua.
+           Nada compete com nada.</p></div>
+      <div class="row"><h3>Cor por papel</h3>
+        <p>Neutro quente escolhido de propósito e uma única cor de ação.
+           Sem gradiente, sem vidro, sem brilho.</p></div>
+      <div class="row"><h3>Ritmo</h3>
+        <p>Respiro maior onde o assunto muda, menor onde continua.
+           Lista é lista — não vira três cards iguais.</p></div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const show = id => {
+    document.querySelectorAll('section').forEach(s => s.classList.toggle('on', s.id === id));
+    document.getElementById('b-antes').setAttribute('aria-pressed', id === 'antes');
+    document.getElementById('b-depois').setAttribute('aria-pressed', id === 'depois');
+  };
+  document.getElementById('b-antes').onclick = () => show('antes');
+  document.getElementById('b-depois').onclick = () => show('depois');
+</script>
+</body>
+</html>

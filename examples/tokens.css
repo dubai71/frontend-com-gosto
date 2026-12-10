@@ -1,0 +1,49 @@
+/* taste-skill — tokens por papel. Troque os valores, mantenha os papéis. */
+:root {
+  /* cor */
+  --bg: #faf8f5;
+  --surface: #ffffff;
+  --ink: #1c1917;
+  --ink-2: #57534e;
+  --line: #e7e2da;
+  --action: #c2410c;
+  --action-ink: #ffffff;
+  --ok: #15803d;
+  --warn: #b45309;
+  --error: #b91c1c;
+
+  /* tipo: escala 1,25 a partir de 16px */
+  --text-sm: 13px;   /* rótulo e metadado */
+  --text-base: 16px; /* leitura */
+  --text-lg: 20px;
+  --text-xl: 25px;
+  --text-2xl: 31px;
+  --text-3xl: 39px;
+  --text-4xl: 49px;
+
+  /* espaço: base 8 */
+  --space-1: 4px;  /* só dentro de componente pequeno */
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+  --space-7: 96px;
+
+  /* raio: um valor por família de objeto */
+  --radius-control: 8px;  /* botão e campo */
+  --radius-card: 12px;
+  --radius-pill: 999px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171412;
+    --surface: #211d1a;
+    --ink: #f5f0ea;
+    --ink-2: #b8ada2;
+    --line: #38312b;
+    --action: #fb923c;
+    --action-ink: #1c1917;
+  }
+}
