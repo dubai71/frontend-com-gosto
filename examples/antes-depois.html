@@ -52,6 +52,11 @@
   .depois .row h3 { font-size: 20px; letter-spacing: -0.01em; }
   .depois .row p { font-size: 16px; line-height: 1.6; color: var(--ink-2); max-width: 60ch; }
   @media (max-width: 640px) { .depois .row { grid-template-columns: 1fr; gap: 8px; } }
+  @media (prefers-color-scheme: dark) {
+    .depois { --bg:#1c1917; --surface:#292524; --ink:#faf8f5; --ink-2:#d6d3d1;
+              --line:#44403c; --action:#fb923c; }
+    .depois .btn { color:#1c1917; }
+  }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
