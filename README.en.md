@@ -1,4 +1,4 @@
-# taste-skill
+# frontend-com-gosto
 
 An anti-slop frontend skill for coding agents: hierarchy, typography, color,
 spacing and states decided before any drawing happens — so the interface stops
@@ -34,9 +34,9 @@ instructions (`AGENTS.md`, `CLAUDE.md`, or equivalent).
 
 Then just ask:
 
-> Build my product landing page using taste-skill.
+> Build my product landing page using frontend-com-gosto.
 
-> This screen looks AI-generated. Review it with taste-skill.
+> This screen looks AI-generated. Review it with frontend-com-gosto.
 
 ## Example
 

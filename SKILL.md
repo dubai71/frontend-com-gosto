@@ -1,9 +1,9 @@
 ---
-name: taste-skill
+name: frontend-com-gosto
 description: Frontend com gosto, sem cara de template gerado por IA. Use ao criar ou revisar site, landing page, painel, dashboard ou componente; quando o resultado parecer genérico; ou quando pedirem hierarquia, tipografia, cor e espaçamento melhores. Qualquer stack.
 ---
 
-# taste-skill
+# frontend-com-gosto
 
 Interface genérica quase nunca é falta de enfeite. É decisão que ninguém tomou:
 a fonte que veio por padrão, o gradiente que todo mundo usa, três cards iguais,

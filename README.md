@@ -1,4 +1,4 @@
-# taste-skill
+# frontend-com-gosto
 
 Skill de frontend anti-slop para agentes de código: hierarquia, tipografia,
 cor, espaçamento e estados decididos antes de desenhar — para a interface parar
@@ -33,9 +33,9 @@ do projeto (`AGENTS.md`, `CLAUDE.md` ou equivalente).
 
 Depois peça normalmente:
 
-> Cria a landing page do meu produto usando a taste-skill.
+> Cria a landing page do meu produto usando a frontend-com-gosto.
 
-> Essa tela está com cara de IA. Revisa com a taste-skill.
+> Essa tela está com cara de IA. Revisa com a frontend-com-gosto.
 
 ## Exemplo
 
